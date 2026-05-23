@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+embednote-嵌入式技术博客/

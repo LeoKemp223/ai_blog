@@ -1,0 +1,52 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const http=require\\('http'\\),fs=require\\('fs'\\),path=require\\('path'\\);const mime={'.html':'text/html','.css':'text/css','.js':'application/javascript','.md':'text/markdown','.json':'application/json','.ico':'image/x-icon'};http.createServer\\(\\(req,res\\)=>{let f='.'+\\(req.url==='/'?'/index.html':req.url\\);const ext=path.extname\\(f\\);fs.readFile\\(f,\\(err,data\\)=>{if\\(err\\){res.writeHead\\(404\\);res.end\\('Not found'\\);return}res.writeHead\\(200,{'Content-Type':mime[ext]||'text/plain','charset':'utf-8'}\\);res.end\\(data\\)}\\)}\\).listen\\(3000,\\(\\)=>console.log\\('Server running at http://localhost:3000/'\\)\\)\")",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/js/config.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/js/router.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/js/renderer.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/js/app.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/css/style.css)",
+      "Bash(node -e \"const http=require\\('http'\\),fs=require\\('fs'\\),path=require\\('path'\\);const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.md':'text/markdown; charset=utf-8','.json':'application/json','.ico':'image/x-icon'};http.createServer\\(\\(req,res\\)=>{let f='.'+\\(req.url==='/'?'/index.html':req.url\\);fs.readFile\\(f,\\(err,data\\)=>{if\\(err\\){res.writeHead\\(404\\);res.end\\('Not found'\\);return}res.writeHead\\(200,{'Content-Type':mime[path.extname\\(f\\)]||'text/plain'}\\);res.end\\(data\\)}\\)}\\).listen\\(3000,\\(\\)=>console.log\\('Server running at http://localhost:3000/'\\)\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(wmic product *)",
+      "Bash(where git *)",
+      "Read(//d/software/Git/**)",
+      "Bash(\"D:/software/Git/unins000.exe\" /SILENT)",
+      "Bash(curl -L -o /d/software/Git-2.54.0-64-bit.exe \"https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe\")",
+      "Bash(mkdir -p /d/software && curl -L -o /d/software/Git-2.54.0-64-bit.exe \"https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe\" 2>&1)",
+      "Bash(curl -L -o \"D:/software/Git-2.54.0-64-bit.exe\" \"https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe\")",
+      "Bash(curl -L -o \"D:/software/Git-2.54.0-64-bit.exe\" \"https://mirrors.huaweicloud.com/git-for-windows/v2.54.0.windows.1/Git-2.54.0-64-bit.exe\")",
+      "Bash(\"D:/software/Git-2.54.0-64-bit.exe\" /VERYSILENT /NORESTART /NOCANCEL /SP- /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS /COMPONENTS=\"icons,ext\\\\reg\\\\shellhere,assoc,assoc_sh\")",
+      "Bash(\"/c/Program Files/Git/cmd/git.exe\" --version)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" --version)",
+      "Bash(\"C:/Program Files/Git/cmd/git.exe\" --version)",
+      "Bash(\"C:/Program Files/Git/cmd/git.exe\" config --global user.name \"LeoKemp223\")",
+      "Bash(\"C:/Program Files/Git/cmd/git.exe\" config --global user.email \"kzyready@163.com\")",
+      "Bash(\"C:/Program Files/Git/cmd/git.exe\" config --global init.defaultBranch main)",
+      "Bash(\"C:/Program Files/Git/cmd/git.exe\" config --global core.quotepath false)",
+      "Bash(\"C:/Program Files/Git/cmd/git.exe\" config --global credential.helper manager)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" config --global user.name \"LeoKemp223\")",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" config --global user.email \"kzyready@163.com\")",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" config --global init.defaultBranch main)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" config --global core.quotepath false)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" config --global credential.helper manager)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" config --global --list)",
+      "Bash(find /d/work -maxdepth 3 -type d -iname \"*embed*\" 2>/dev/null)",
+      "Read(//d/work/**)",
+      "Bash(find /d/ -maxdepth 3 -type d -iname \"*embednote*\" 2>/dev/null)",
+      "Read(//d//**)",
+      "Bash(node -e \"const http=require\\('http'\\),fs=require\\('fs'\\),path=require\\('path'\\);const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.md':'text/markdown; charset=utf-8'};http.createServer\\(\\(req,res\\)=>{let f='.'+\\(req.url==='/'?'/index.html':req.url.split\\('?'\\)[0]\\);fs.readFile\\(f,\\(err,data\\)=>{if\\(err\\){res.writeHead\\(404\\);res.end\\('Not found'\\);return}res.writeHead\\(200,{'Content-Type':mime[path.extname\\(f\\)]||'text/plain'}\\);res.end\\(data\\)}\\)}\\).listen\\(3000,\\(\\)=>console.log\\('http://localhost:3000/'\\)\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/posts/embedded-learning-roadmap.md)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" init)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" add -A)",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" status)",
+      "Bash(echo \"embednote-嵌入式技术博客/\")",
+      "Bash(\"D:/Program Files/Git/cmd/git.exe\" rm --cached -r \"embednote-嵌入式技术博客\")"
+    ],
+    "additionalDirectories": [
+      "D:\\software"
+    ]
+  }
+}

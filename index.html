@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小智学长</title>
+  <meta name="description" content="500强资深嵌入式开发工程师 | C语言 / 51单片机 / STM32 / ESP32 / RTOS / 嵌入式Linux 教程与实战分享">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b1e36'/%3E%3Crect x='28' y='28' width='44' height='44' rx='6' fill='none' stroke='%2360a5fa' stroke-width='5'/%3E%3Crect x='40' y='40' width='20' height='20' rx='2' fill='%232563eb'/%3E%3Cline x1='50' y1='10' x2='50' y2='28' stroke='%2360a5fa' stroke-width='4'/%3E%3Cline x1='50' y1='72' x2='50' y2='90' stroke='%2360a5fa' stroke-width='4'/%3E%3Cline x1='10' y1='50' x2='28' y2='50' stroke='%2360a5fa' stroke-width='4'/%3E%3Cline x1='72' y1='50' x2='90' y2='50' stroke='%2360a5fa' stroke-width='4'/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Highlight.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/article.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand-group" onclick="window.location.hash='#/'">
+        <div class="nav-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
+        <div class="nav-brand-text">
+          <a href="#/" class="nav-brand">小智学长</a>
+          <span class="nav-tagline">专注嵌入式技术分享</span>
+        </div>
+      </div>
+
+      <nav class="nav-center" id="navMenu">
+        <a href="#/" class="nav-link" data-page="home"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>首页</a>
+        <a href="#/about" class="nav-link" data-page="about"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>关于</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:12px;margin-left:0;">
+        <div class="nav-search">
+          <input type="text" class="nav-search-input" id="searchInput" placeholder="搜索文章..." oninput="handleSearch(this.value)">
+          <svg class="nav-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </div>
+        <div class="nav-mobile-toggle" id="mobileToggle" onclick="toggleMobileMenu()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="app" class="main-content"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div style="max-width:var(--max-width-wide);margin:0 auto;">
+      <div class="footer-brand">
+        <span style="font-size:16px;">&#10024;</span>
+        <span class="footer-brand-name">小智学长</span>
+        <span class="footer-sep">|</span>
+        <span style="color:#94a3b8;">专注于嵌入式开发技术分享</span>
+      </div>
+      <p class="footer-desc">本站文章由小智学长原创，致力于在C语言、单片机、RTOS、嵌入式Linux等领域建立清晰的技术路线。</p>
+      <p class="footer-copy">&copy; 2025 小智学长. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- CDN Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

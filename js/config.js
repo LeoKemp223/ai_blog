@@ -3,7 +3,7 @@ var SITE_CONFIG = {
   description: '500强资深嵌入式开发工程师 | 嵌入式全栈教程 | C语言 / 51单片机 / STM32 / ESP32 / RTOS / 嵌入式Linux',
   author: '小智学长',
   bio: '500强资深嵌入式开发工程师，嵌入式全栈，AI硬件探索者。做过不少智能硬件产品，有卖上百万台的。',
-  baseUrl: '/',
+  baseUrl: '/ai_blog/',
   socials: [
     { name: 'B站', url: 'https://space.bilibili.com/383943678/' },
     { name: 'CSDN', url: 'https://blog.csdn.net/u014615943' },

@@ -100,6 +100,21 @@ baseUrl: '/你的仓库名/',
 
 如果使用自定义域名，则改为 `/`。
 
+### 5. 后续更新文章
+
+部署完成后，更新文章只需三步：
+
+```bash
+# 1. 在 posts/ 下创建新的 .md 文件
+# 2. 在 js/config.js 的 posts 数组中添加对应条目
+# 3. 推送到 GitHub
+git add .
+git commit -m "add: 新文章标题"
+git push
+```
+
+GitHub Pages 会自动更新，1-2 分钟后生效。
+
 ## License
 
 MIT
